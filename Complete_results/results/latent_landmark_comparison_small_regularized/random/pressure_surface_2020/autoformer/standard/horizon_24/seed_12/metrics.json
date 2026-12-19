@@ -1,0 +1,18 @@
+{
+  "backbone": "autoformer",
+  "head": "standard",
+  "selection_method": "random",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.014489652118215903,
+  "validation_mse": 0.026376742926927713,
+  "test_mse": 0.03946827529050368,
+  "test_mae": 0.1548384989670617,
+  "best_epoch": 7,
+  "elapsed_seconds": 27.543640553951263,
+  "parameters": 56261,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

@@ -1,0 +1,35 @@
+{
+  "backbone": "itransformer",
+  "head": "liquid",
+  "qd": true,
+  "method": "qdeim",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.0011962114532196788,
+  "validation_mse": 0.02777606668383635,
+  "test_mse": 0.02319364644827807,
+  "test_mae": 0.11635572037479422,
+  "layer_mean_budget": [
+    2.0,
+    2.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 6,
+      "max_kv_budget": 2,
+      "mean_selected_kv": 2.0
+    },
+    {
+      "input_tokens": 6,
+      "max_kv_budget": 2,
+      "mean_selected_kv": 2.0
+    }
+  ],
+  "best_epoch": 200,
+  "elapsed_seconds": 548.9782260777429,
+  "parameters": 146382,
+  "train_samples": 2171,
+  "val_samples": 502,
+  "test_samples": 502
+}

@@ -1,0 +1,21 @@
+# Ignore everything inside Complete_results
+/Complete_results/**
+
+# Allow traversal of all nested directories
+!/Complete_results/**/
+
+# Include only CSV, JSON, and Python files
+!/Complete_results/**/*.csv
+!/Complete_results/**/*.json
+!/Complete_results/**/*.py
+
+# Ignore backups and temporary files
+__pycache__/
+*.pyc
+*.swp
+
+# Backups: retain only Python and shell scripts
+/Backups/**
+!/Backups/**/
+!/Backups/**/*.py
+!/Backups/**/*.sh

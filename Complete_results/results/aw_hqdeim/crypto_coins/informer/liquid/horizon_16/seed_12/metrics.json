@@ -1,0 +1,21 @@
+{
+  "backbone": "informer",
+  "head": "liquid",
+  "qd": true,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.017003531087787484,
+  "validation_mse": 0.023552685232740116,
+  "test_mse": 0.043928203164112,
+  "test_mae": 0.18169883092244465,
+  "layer_mean_budget": [
+    15.0,
+    15.0
+  ],
+  "best_epoch": 1,
+  "elapsed_seconds": 1881.5978856608272,
+  "parameters": 158218,
+  "train_samples": 1758,
+  "val_samples": 421,
+  "test_samples": 420
+}

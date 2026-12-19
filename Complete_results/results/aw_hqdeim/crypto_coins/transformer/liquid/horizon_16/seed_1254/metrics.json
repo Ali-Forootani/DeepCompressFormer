@@ -1,0 +1,21 @@
+{
+  "backbone": "transformer",
+  "head": "liquid",
+  "qd": true,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.001425794150947304,
+  "validation_mse": 0.0022448917061108167,
+  "test_mse": 0.00345376804027529,
+  "test_mae": 0.04723625651427678,
+  "layer_mean_budget": [
+    14.5,
+    14.75
+  ],
+  "best_epoch": 15,
+  "elapsed_seconds": 1779.5644463701174,
+  "parameters": 145866,
+  "train_samples": 1758,
+  "val_samples": 421,
+  "test_samples": 420
+}

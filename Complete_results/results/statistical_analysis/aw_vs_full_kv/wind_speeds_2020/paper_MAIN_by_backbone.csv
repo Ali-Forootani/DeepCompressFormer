@@ -1,0 +1,6 @@
+dataset,backbone,test_mse_mean_sd_aw_hqdeim,test_mse_mean_sd_full_kv,test_mae_mean_sd_aw_hqdeim,test_mae_mean_sd_full_kv,n_runs_aw_hqdeim,n_runs_full_kv,test_mse_improvement_pct_mean_sd,test_mae_improvement_pct_mean_sd,aw_wins,n_pairs,n_horizons
+wind_speeds_2020,autoformer,0.02207 ± 0.00243,0.02206 ± 0.0021,0.1183 ± 0.00762,0.118 ± 0.00608,48,48,-0.7269 ± 13.5,-0.502 ± 7.76,25,48,4
+wind_speeds_2020,informer,0.01627 ± 0.0035,0.01655 ± 0.0037,0.09671 ± 0.0116,0.09824 ± 0.012,48,48,0.8584 ± 11.1,1.312 ± 6.73,29,48,4
+wind_speeds_2020,itransformer,0.01817 ± 0.0028,0.01822 ± 0.00286,0.1037 ± 0.00862,0.1039 ± 0.00874,48,48,0.1321 ± 4.71,0.1343 ± 2.35,27,48,4
+wind_speeds_2020,patchtst,0.02224 ± 0.0155,0.02021 ± 0.00552,0.1132 ± 0.0332,0.1097 ± 0.0174,48,48,-11.6 ± 64.9,-3.769 ± 25,19,48,4
+wind_speeds_2020,transformer,0.01637 ± 0.00317,0.01598 ± 0.00359,0.09648 ± 0.0104,0.09562 ± 0.0118,48,48,-3.53 ± 9.33,-1.191 ± 4.79,12,48,4

@@ -1,0 +1,35 @@
+{
+  "backbone": "informer",
+  "head": "liquid",
+  "qd": true,
+  "method": "aw_hqdeim",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.021799690278909975,
+  "validation_mse": 0.016016190632795677,
+  "test_mse": 0.01810142992735862,
+  "test_mae": 0.10305496641962553,
+  "layer_mean_budget": [
+    64.0,
+    32.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    },
+    {
+      "input_tokens": 128,
+      "max_kv_budget": 32,
+      "mean_selected_kv": 32.0
+    }
+  ],
+  "best_epoch": 10,
+  "elapsed_seconds": 1286.5702024614438,
+  "parameters": 146253,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

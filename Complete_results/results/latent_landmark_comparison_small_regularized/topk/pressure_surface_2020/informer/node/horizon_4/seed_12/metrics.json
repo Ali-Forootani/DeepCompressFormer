@@ -1,0 +1,18 @@
+{
+  "backbone": "informer",
+  "head": "node",
+  "selection_method": "topk",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.0015720892185605438,
+  "validation_mse": 0.004191188114362025,
+  "test_mse": 0.007753487255262292,
+  "test_mae": 0.06805470551724292,
+  "best_epoch": 63,
+  "elapsed_seconds": 40.735774639993906,
+  "parameters": 34981,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

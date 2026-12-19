@@ -1,0 +1,35 @@
+{
+  "backbone": "transformer",
+  "head": "liquid",
+  "qd": true,
+  "method": "encoder_h2o",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.019194458622043414,
+  "validation_mse": 0.016008418187116964,
+  "test_mse": 0.01868419129785588,
+  "test_mae": 0.1040733728858588,
+  "layer_mean_budget": [
+    64.0,
+    64.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    },
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    }
+  ],
+  "best_epoch": 25,
+  "elapsed_seconds": 740.1159857176244,
+  "parameters": 146253,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

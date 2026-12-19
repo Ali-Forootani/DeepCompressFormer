@@ -1,0 +1,18 @@
+{
+  "backbone": "itransformer",
+  "head": "standard",
+  "selection_method": "topk",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.00699771929645431,
+  "validation_mse": 0.01974558600417848,
+  "test_mse": 0.032287699446958654,
+  "test_mae": 0.14157954025268554,
+  "best_epoch": 11,
+  "elapsed_seconds": 30.601575332693756,
+  "parameters": 68838,
+  "train_samples": 1778,
+  "val_samples": 424,
+  "test_samples": 425
+}

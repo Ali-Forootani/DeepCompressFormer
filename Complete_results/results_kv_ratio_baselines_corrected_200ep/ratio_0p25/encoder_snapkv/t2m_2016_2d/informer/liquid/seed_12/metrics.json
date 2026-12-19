@@ -1,0 +1,35 @@
+{
+  "backbone": "informer",
+  "head": "liquid",
+  "qd": true,
+  "method": "encoder_snapkv",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.0017114421275200007,
+  "validation_mse": 0.0026113108924303583,
+  "test_mse": 0.003580542494431426,
+  "test_mae": 0.04387586392337598,
+  "layer_mean_budget": [
+    64.0,
+    32.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    },
+    {
+      "input_tokens": 128,
+      "max_kv_budget": 32,
+      "mean_selected_kv": 32.0
+    }
+  ],
+  "best_epoch": 10,
+  "elapsed_seconds": 2036.0976729160175,
+  "parameters": 146253,
+  "train_samples": 5869,
+  "val_samples": 1295,
+  "test_samples": 1295
+}

@@ -1,0 +1,35 @@
+{
+  "backbone": "autoformer",
+  "head": "koopman",
+  "qd": false,
+  "method": "full",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.026918151320261693,
+  "validation_mse": 0.01882917636480087,
+  "test_mse": 0.022446436576134297,
+  "test_mae": 0.11521657609062896,
+  "layer_mean_budget": [
+    256.0,
+    256.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 256,
+      "mean_selected_kv": 256.0
+    },
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 256,
+      "mean_selected_kv": 256.0
+    }
+  ],
+  "best_epoch": 25,
+  "elapsed_seconds": 631.9499712772667,
+  "parameters": 129677,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

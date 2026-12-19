@@ -1,0 +1,21 @@
+{
+  "backbone": "autoformer",
+  "head": "liquid",
+  "qd": true,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.0016877093286417329,
+  "validation_mse": 0.008357414961474897,
+  "test_mse": 0.01007315091875069,
+  "test_mae": 0.07593300560419777,
+  "layer_mean_budget": [
+    14.000000953674316,
+    15.000000953674316
+  ],
+  "best_epoch": 5,
+  "elapsed_seconds": 7047.926483587362,
+  "parameters": 179663,
+  "train_samples": 5869,
+  "val_samples": 1295,
+  "test_samples": 1295
+}

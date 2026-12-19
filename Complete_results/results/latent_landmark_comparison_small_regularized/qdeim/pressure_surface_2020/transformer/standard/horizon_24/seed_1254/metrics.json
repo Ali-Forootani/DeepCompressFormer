@@ -1,0 +1,18 @@
+{
+  "backbone": "transformer",
+  "head": "standard",
+  "selection_method": "qdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.01258740277389124,
+  "validation_mse": 0.01768813492395939,
+  "test_mse": 0.029392922782211853,
+  "test_mae": 0.1318963210931499,
+  "best_epoch": 7,
+  "elapsed_seconds": 224.77851909492165,
+  "parameters": 56133,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

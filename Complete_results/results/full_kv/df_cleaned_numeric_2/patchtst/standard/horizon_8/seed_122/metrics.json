@@ -1,0 +1,21 @@
+{
+  "backbone": "patchtst",
+  "head": "standard",
+  "qd": false,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.004603614736813413,
+  "validation_mse": 0.022261472704174282,
+  "test_mse": 0.029680721145338994,
+  "test_mae": 0.13039519351114792,
+  "layer_mean_budget": [
+    null,
+    null
+  ],
+  "best_epoch": 30,
+  "elapsed_seconds": 62.633236929774284,
+  "parameters": 144772,
+  "train_samples": 2187,
+  "val_samples": 518,
+  "test_samples": 518
+}

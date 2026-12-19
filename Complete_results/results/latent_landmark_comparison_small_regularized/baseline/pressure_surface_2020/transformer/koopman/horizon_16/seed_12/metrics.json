@@ -1,0 +1,18 @@
+{
+  "backbone": "transformer",
+  "head": "koopman",
+  "selection_method": "baseline",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 0,
+  "train_mse": 0.013536031629693253,
+  "validation_mse": 0.029472343764215144,
+  "test_mse": 0.03631066726235782,
+  "test_mae": 0.1477149907280417,
+  "best_epoch": 55,
+  "elapsed_seconds": 27.871353219263256,
+  "parameters": 32357,
+  "train_samples": 1778,
+  "val_samples": 424,
+  "test_samples": 425
+}

@@ -1,0 +1,18 @@
+{
+  "backbone": "informer",
+  "head": "node",
+  "selection_method": "awqdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.0014188999653528523,
+  "validation_mse": 0.003325980327544956,
+  "test_mse": 0.007081201522519441,
+  "test_mae": 0.06442381228134889,
+  "best_epoch": 47,
+  "elapsed_seconds": 228.4250483913347,
+  "parameters": 34981,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

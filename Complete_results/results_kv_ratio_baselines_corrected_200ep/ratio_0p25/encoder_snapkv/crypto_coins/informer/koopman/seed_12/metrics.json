@@ -1,0 +1,35 @@
+{
+  "backbone": "informer",
+  "head": "koopman",
+  "qd": true,
+  "method": "encoder_snapkv",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.017787181513650076,
+  "validation_mse": 0.012509446576105384,
+  "test_mse": 0.050249420323418184,
+  "test_mae": 0.18961864150457783,
+  "layer_mean_budget": [
+    64.0,
+    32.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    },
+    {
+      "input_tokens": 128,
+      "max_kv_budget": 32,
+      "mean_selected_kv": 32.0
+    }
+  ],
+  "best_epoch": 90,
+  "elapsed_seconds": 362.7781240371987,
+  "parameters": 129290,
+  "train_samples": 1750,
+  "val_samples": 413,
+  "test_samples": 412
+}

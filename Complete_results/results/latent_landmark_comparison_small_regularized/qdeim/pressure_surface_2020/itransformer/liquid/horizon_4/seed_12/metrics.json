@@ -1,0 +1,18 @@
+{
+  "backbone": "itransformer",
+  "head": "liquid",
+  "selection_method": "qdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.001355939335163745,
+  "validation_mse": 0.0034449608842714117,
+  "test_mse": 0.0070507928081180735,
+  "test_mae": 0.0663099878167124,
+  "best_epoch": 57,
+  "elapsed_seconds": 280.777888007462,
+  "parameters": 57190,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

@@ -1,0 +1,6 @@
+dataset,backbone,test_mse_mean_sd_aw_hqdeim,test_mse_mean_sd_full_kv,test_mae_mean_sd_aw_hqdeim,test_mae_mean_sd_full_kv,n_runs_aw_hqdeim,n_runs_full_kv,test_mse_improvement_pct_mean_sd,test_mae_improvement_pct_mean_sd,aw_wins,n_pairs,n_horizons
+pressure_surface_2020,autoformer,0.02875 ± 0.0018,0.02878 ± 0.00115,0.1336 ± 0.00418,0.1331 ± 0.0034,48,48,0.0762 ± 5.31,-0.4204 ± 2.71,30,48,4
+pressure_surface_2020,informer,0.01749 ± 0.00819,0.01739 ± 0.00771,0.09662 ± 0.0265,0.09572 ± 0.0254,48,48,-3.107 ± 27,-1.711 ± 14.5,19,48,4
+pressure_surface_2020,itransformer,0.02377 ± 0.01,0.02378 ± 0.01,0.1191 ± 0.0283,0.1192 ± 0.0281,48,48,-0.04534 ± 8.47,0.005768 ± 5.22,25,48,4
+pressure_surface_2020,patchtst,0.0363 ± 0.00778,0.03964 ± 0.0123,0.1502 ± 0.0152,0.1561 ± 0.0252,48,48,0.4629 ± 40.7,1.47 ± 19.2,26,48,4
+pressure_surface_2020,transformer,0.02067 ± 0.00847,0.02361 ± 0.00917,0.1063 ± 0.0263,0.1154 ± 0.0287,48,48,9.857 ± 31.5,6.738 ± 15.6,35,48,4

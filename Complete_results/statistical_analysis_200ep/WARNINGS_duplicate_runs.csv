@@ -1,0 +1,1 @@
+source,method,dataset,backbone,head,seed,ratio,test_mse,test_rmse,test_mae,train_mse,validation_mse,elapsed_seconds,parameters,best_epoch,kv_selected_per_layer,kv_original_per_layer,kv_retained_pct,kv_reduction_pct,epochs,device_requested,train_samples,test_samples

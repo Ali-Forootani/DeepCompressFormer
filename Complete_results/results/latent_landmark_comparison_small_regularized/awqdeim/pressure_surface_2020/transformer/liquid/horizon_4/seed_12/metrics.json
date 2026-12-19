@@ -1,0 +1,18 @@
+{
+  "backbone": "transformer",
+  "head": "liquid",
+  "selection_method": "awqdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.001701459594945002,
+  "validation_mse": 0.0032348564937027223,
+  "test_mse": 0.006320345565437997,
+  "test_mae": 0.05859614553386069,
+  "best_epoch": 32,
+  "elapsed_seconds": 237.31629238836467,
+  "parameters": 36037,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

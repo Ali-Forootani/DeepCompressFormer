@@ -1,0 +1,35 @@
+{
+  "backbone": "informer",
+  "head": "koopman",
+  "qd": true,
+  "method": "encoder_h2o",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.0060155179619063096,
+  "validation_mse": 0.02613684486213539,
+  "test_mse": 0.023633636273658082,
+  "test_mae": 0.11734606365864125,
+  "layer_mean_budget": [
+    64.0,
+    32.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 256,
+      "max_kv_budget": 64,
+      "mean_selected_kv": 64.0
+    },
+    {
+      "input_tokens": 128,
+      "max_kv_budget": 32,
+      "mean_selected_kv": 32.0
+    }
+  ],
+  "best_epoch": 190,
+  "elapsed_seconds": 471.4748444156721,
+  "parameters": 129806,
+  "train_samples": 2171,
+  "val_samples": 502,
+  "test_samples": 502
+}

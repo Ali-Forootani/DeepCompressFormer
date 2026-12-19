@@ -1,0 +1,24 @@
+{
+  "backbone": "patchtst",
+  "head": "standard",
+  "qd": false,
+  "budget_max": 4,
+  "recent_window": 8,
+  "attention_mode": "sliding",
+  "attention_chunk": 4,
+  "rank": 4,
+  "train_mse": 0.00024621105893364164,
+  "validation_mse": 0.024418453612458816,
+  "test_mse": 0.0463561697464513,
+  "test_mae": 0.16981856653837646,
+  "layer_mean_budget": [
+    9.75,
+    9.75
+  ],
+  "best_epoch": 150,
+  "elapsed_seconds": 89.4345327578485,
+  "parameters": 128053,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

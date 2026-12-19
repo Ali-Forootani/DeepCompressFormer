@@ -1,0 +1,18 @@
+{
+  "backbone": "patchtst",
+  "head": "liquid",
+  "selection_method": "baseline",
+  "budget_max": 4,
+  "rank": 4,
+  "landmark_count": 0,
+  "train_mse": 0.02600860778070542,
+  "validation_mse": 0.028171183674965263,
+  "test_mse": 0.028698570756351245,
+  "test_mae": 0.13179232294419232,
+  "best_epoch": 11,
+  "elapsed_seconds": 167.27292500529438,
+  "parameters": 29005,
+  "train_samples": 1778,
+  "val_samples": 424,
+  "test_samples": 425
+}

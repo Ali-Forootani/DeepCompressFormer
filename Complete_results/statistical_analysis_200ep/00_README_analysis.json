@@ -1,0 +1,57 @@
+{
+  "roots_scanned": [
+    "/home/forootani/Documents/Koopformer/DeepCompressFormer/Complete_results/results_full_aw_hqdeim_fixed_200ep",
+    "/home/forootani/Documents/Koopformer/DeepCompressFormer/Complete_results/results_kv_ratio_baselines_corrected_200ep"
+  ],
+  "ratios_analyzed": [
+    0.25
+  ],
+  "valid_run_count": 2040,
+  "invalid_warning_count": 0,
+  "duplicate_count": 0,
+  "ranking_row_count": 2040,
+  "total_expected": 1740,
+  "total_missing": 0,
+  "seed_list": [
+    12,
+    122,
+    1254
+  ],
+  "dataset_labels": {
+    "pressure_surface_2020": "Pressure",
+    "crypto_coins": "Cryptocurrency",
+    "t2m_2016_2d": "Temperature",
+    "wind_speeds_2020": "Wind Speed",
+    "df_cleaned_numeric_2": "Energy"
+  },
+  "method_labels": {
+    "full": "Full-KV",
+    "aw_hqdeim": "AW-HQDEIM",
+    "random_kv": "Random KV",
+    "attention_topk": "Attention TopK",
+    "encoder_snapkv": "Encoder SnapKV",
+    "encoder_h2o": "Encoder H2O",
+    "qdeim": "QDEIM"
+  },
+  "bootstrap_replicates": 10000,
+  "signflip_permutations": 20000,
+  "notes": [
+    "Only completed 200-epoch runs with saved config.json, metrics.json and best.pt are accepted.",
+    "Full KV is a single ratio-independent reference; not replicated as additional physical runs.",
+    "Full-KV's configured budget ratio is retained as configured_budget_ratio, while its analytical ratio is NaN.",
+    "Ranking pools contain one complete-three-seed mean per method, including Full-KV exactly once.",
+    "Ranks are computed over available methods in each dataset/backbone/head/ratio configuration; missing methods are not imputed.",
+    "Rank 1 denotes minimum test error. Winner ties use np.isclose; ranks use scipy.stats.rankdata average ties.",
+    "MAE/MSE are on MinMax-scaled targets, not original engineering units.",
+    "RMSE is calculated per run as sqrt(test_mse), then summarized across seeds.",
+    "The relative percentage improvement is paired per seed, then averaged; it is not the ratio of aggregated mean MSE values.",
+    "For statistical inference, first average paired seed differences per backbone-head configuration.",
+    "Sign-flip tests and bootstrap confidence intervals are exploratory over architecture configurations; architectures are not independent random samples.",
+    "Holm correction is applied within each dataset, budget ratio and reference family.",
+    "No statistically meaningful seed-only significance claim is made from n=3 seeds.",
+    "KV retention is total selected token count / total available token count across attention layers, not actual peak memory or FLOPs.",
+    "CPU/GPU and machine details are not recorded in config; do not interpret elapsed_seconds as hardware-controlled speedups.",
+    "The encoder SnapKV and H2O variants are adaptations, not original autoregressive inference algorithms.",
+    "H2O on iTransformer is not included in the scheduled design."
+  ]
+}

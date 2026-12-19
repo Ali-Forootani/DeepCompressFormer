@@ -1,0 +1,18 @@
+{
+  "backbone": "patchtst",
+  "head": "standard",
+  "selection_method": "awqdeim",
+  "budget_max": 4,
+  "rank": 4,
+  "landmark_count": 4,
+  "train_mse": 0.00804497261729842,
+  "validation_mse": 0.01977162370697046,
+  "test_mse": 0.03952949067099775,
+  "test_mae": 0.14731334481212638,
+  "best_epoch": 24,
+  "elapsed_seconds": 34.410145519301295,
+  "parameters": 49101,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

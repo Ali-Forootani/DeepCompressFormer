@@ -1,0 +1,35 @@
+{
+  "backbone": "patchtst",
+  "head": "liquid",
+  "qd": true,
+  "method": "encoder_snapkv",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.0017370239903074164,
+  "validation_mse": 0.002671667779274429,
+  "test_mse": 0.005046940876250102,
+  "test_mae": 0.05224601649869823,
+  "layer_mean_budget": [
+    8.0,
+    8.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 32,
+      "max_kv_budget": 8,
+      "mean_selected_kv": 8.0
+    },
+    {
+      "input_tokens": 32,
+      "max_kv_budget": 8,
+      "mean_selected_kv": 8.0
+    }
+  ],
+  "best_epoch": 15,
+  "elapsed_seconds": 1115.047757776454,
+  "parameters": 134157,
+  "train_samples": 5869,
+  "val_samples": 1295,
+  "test_samples": 1295
+}

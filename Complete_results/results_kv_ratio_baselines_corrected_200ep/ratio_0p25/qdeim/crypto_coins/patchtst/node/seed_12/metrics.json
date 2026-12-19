@@ -1,0 +1,35 @@
+{
+  "backbone": "patchtst",
+  "head": "node",
+  "qd": true,
+  "method": "qdeim",
+  "budget_max": null,
+  "budget_ratio": 0.25,
+  "rank": 8,
+  "train_mse": 0.001901645941393716,
+  "validation_mse": 0.005625345642716775,
+  "test_mse": 0.003720579108277571,
+  "test_mae": 0.050633121076911015,
+  "layer_mean_budget": [
+    8.0,
+    8.0
+  ],
+  "layer_budget_details": [
+    {
+      "input_tokens": 32,
+      "max_kv_budget": 8,
+      "mean_selected_kv": 8.0
+    },
+    {
+      "input_tokens": 32,
+      "max_kv_budget": 8,
+      "mean_selected_kv": 8.0
+    }
+  ],
+  "best_epoch": 15,
+  "elapsed_seconds": 307.7403208427131,
+  "parameters": 128266,
+  "train_samples": 1750,
+  "val_samples": 413,
+  "test_samples": 412
+}

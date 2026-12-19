@@ -1,0 +1,18 @@
+{
+  "backbone": "autoformer",
+  "head": "liquid",
+  "selection_method": "qdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.00940330952239436,
+  "validation_mse": 0.016239579199650966,
+  "test_mse": 0.03060771876123459,
+  "test_mae": 0.14052113722881954,
+  "best_epoch": 10,
+  "elapsed_seconds": 242.29245522990823,
+  "parameters": 36165,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

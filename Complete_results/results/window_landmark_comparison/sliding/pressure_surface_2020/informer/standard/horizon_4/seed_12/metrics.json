@@ -1,0 +1,24 @@
+{
+  "backbone": "informer",
+  "head": "standard",
+  "qd": false,
+  "budget_max": 16,
+  "recent_window": 64,
+  "attention_mode": "sliding",
+  "attention_chunk": 16,
+  "rank": 8,
+  "train_mse": 0.003160591704885387,
+  "validation_mse": 0.020317313293798253,
+  "test_mse": 0.031095789008064183,
+  "test_mae": 0.13469990570976206,
+  "layer_mean_budget": [
+    69.25,
+    59.5
+  ],
+  "best_epoch": 20,
+  "elapsed_seconds": 225.8543742503971,
+  "parameters": 154509,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

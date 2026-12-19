@@ -1,0 +1,21 @@
+{
+  "backbone": "informer",
+  "head": "koopman",
+  "qd": false,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.0009291632503504716,
+  "validation_mse": 0.007148224819037649,
+  "test_mse": 0.01171084431798023,
+  "test_mae": 0.07826392722184884,
+  "layer_mean_budget": [
+    null,
+    null
+  ],
+  "best_epoch": 105,
+  "elapsed_seconds": 70.2364219231531,
+  "parameters": 142541,
+  "train_samples": 1786,
+  "val_samples": 432,
+  "test_samples": 433
+}

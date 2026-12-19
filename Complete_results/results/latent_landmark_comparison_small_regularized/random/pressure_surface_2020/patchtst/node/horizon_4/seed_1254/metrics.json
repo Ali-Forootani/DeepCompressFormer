@@ -1,0 +1,18 @@
+{
+  "backbone": "patchtst",
+  "head": "node",
+  "selection_method": "random",
+  "budget_max": 4,
+  "rank": 4,
+  "landmark_count": 4,
+  "train_mse": 0.006077567112512429,
+  "validation_mse": 0.009579276751487627,
+  "test_mse": 0.01442668282467386,
+  "test_mae": 0.08957891333294132,
+  "best_epoch": 21,
+  "elapsed_seconds": 38.2211341522634,
+  "parameters": 27949,
+  "train_samples": 1790,
+  "val_samples": 436,
+  "test_samples": 437
+}

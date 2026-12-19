@@ -1,0 +1,21 @@
+{
+  "backbone": "autoformer",
+  "head": "koopman",
+  "qd": false,
+  "budget_max": 16,
+  "rank": 8,
+  "train_mse": 0.006191051498813144,
+  "validation_mse": 0.03959748499938577,
+  "test_mse": 0.08722781859062335,
+  "test_mae": 0.22086923486656612,
+  "layer_mean_budget": [
+    null,
+    null
+  ],
+  "best_epoch": 20,
+  "elapsed_seconds": 88.51617144793272,
+  "parameters": 162764,
+  "train_samples": 1770,
+  "val_samples": 433,
+  "test_samples": 432
+}

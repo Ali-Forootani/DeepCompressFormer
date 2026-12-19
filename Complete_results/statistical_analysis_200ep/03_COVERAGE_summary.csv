@@ -1,0 +1,7 @@
+method,ratio,sum,count
+Attention TopK,0.25,300,300
+AW-HQDEIM,0.25,300,300
+Encoder H2O,0.25,240,240
+Encoder SnapKV,0.25,300,300
+Full-KV,,300,300
+Random KV,0.25,300,300

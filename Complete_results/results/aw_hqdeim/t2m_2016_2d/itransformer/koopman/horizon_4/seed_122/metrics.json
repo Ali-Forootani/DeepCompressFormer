@@ -1,0 +1,21 @@
+{
+  "backbone": "itransformer",
+  "head": "koopman",
+  "qd": true,
+  "budget_max": 4,
+  "rank": 4,
+  "train_mse": 0.00024827561685352085,
+  "validation_mse": 0.0008565601853816682,
+  "test_mse": 0.0012048152768665734,
+  "test_mae": 0.026279730166772472,
+  "layer_mean_budget": [
+    1.5,
+    1.0
+  ],
+  "best_epoch": 95,
+  "elapsed_seconds": 237.8249422069639,
+  "parameters": 129933,
+  "train_samples": 5889,
+  "val_samples": 1315,
+  "test_samples": 1315
+}

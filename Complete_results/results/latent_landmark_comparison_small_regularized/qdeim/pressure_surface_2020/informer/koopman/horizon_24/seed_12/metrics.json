@@ -1,0 +1,18 @@
+{
+  "backbone": "informer",
+  "head": "koopman",
+  "selection_method": "qdeim",
+  "budget_max": 16,
+  "rank": 8,
+  "landmark_count": 16,
+  "train_mse": 0.014502720150345911,
+  "validation_mse": 0.019422939266913977,
+  "test_mse": 0.024461831484767174,
+  "test_mae": 0.12034347623372249,
+  "best_epoch": 58,
+  "elapsed_seconds": 231.78426912799478,
+  "parameters": 32613,
+  "train_samples": 1770,
+  "val_samples": 416,
+  "test_samples": 417
+}

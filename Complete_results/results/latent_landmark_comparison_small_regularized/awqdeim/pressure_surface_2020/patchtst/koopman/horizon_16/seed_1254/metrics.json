@@ -1,0 +1,18 @@
+{
+  "backbone": "patchtst",
+  "head": "koopman",
+  "selection_method": "awqdeim",
+  "budget_max": 4,
+  "rank": 4,
+  "landmark_count": 4,
+  "train_mse": 0.009717401134686207,
+  "validation_mse": 0.01739424632967643,
+  "test_mse": 0.022617038530461927,
+  "test_mae": 0.11524449830896714,
+  "best_epoch": 77,
+  "elapsed_seconds": 38.2028317656368,
+  "parameters": 25325,
+  "train_samples": 1778,
+  "val_samples": 424,
+  "test_samples": 425
+}
