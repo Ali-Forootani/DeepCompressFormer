@@ -27,11 +27,11 @@
   "method_labels": {
     "full": "Full-KV",
     "aw_hqdeim": "AW-HQDEIM",
-    "random_kv": "Random KV",
+    "random_kv": "Random-KV",
     "attention_topk": "Attention TopK",
     "encoder_snapkv": "Encoder SnapKV",
     "encoder_h2o": "Encoder H2O",
-    "qdeim": "QDEIM"
+    "qdeim": "Q-DEIM"
   },
   "bootstrap_replicates": 10000,
   "signflip_permutations": 20000,

@@ -599,306 +599,306 @@ AW-HQDEIM,0.25,Energy,itransformer,node,1254,True
 AW-HQDEIM,0.25,Energy,itransformer,liquid,12,True
 AW-HQDEIM,0.25,Energy,itransformer,liquid,122,True
 AW-HQDEIM,0.25,Energy,itransformer,liquid,1254,True
-Random KV,0.25,Pressure,transformer,standard,12,True
-Random KV,0.25,Pressure,transformer,standard,122,True
-Random KV,0.25,Pressure,transformer,standard,1254,True
-Random KV,0.25,Pressure,transformer,koopman,12,True
-Random KV,0.25,Pressure,transformer,koopman,122,True
-Random KV,0.25,Pressure,transformer,koopman,1254,True
-Random KV,0.25,Pressure,transformer,node,12,True
-Random KV,0.25,Pressure,transformer,node,122,True
-Random KV,0.25,Pressure,transformer,node,1254,True
-Random KV,0.25,Pressure,transformer,liquid,12,True
-Random KV,0.25,Pressure,transformer,liquid,122,True
-Random KV,0.25,Pressure,transformer,liquid,1254,True
-Random KV,0.25,Pressure,patchtst,standard,12,True
-Random KV,0.25,Pressure,patchtst,standard,122,True
-Random KV,0.25,Pressure,patchtst,standard,1254,True
-Random KV,0.25,Pressure,patchtst,koopman,12,True
-Random KV,0.25,Pressure,patchtst,koopman,122,True
-Random KV,0.25,Pressure,patchtst,koopman,1254,True
-Random KV,0.25,Pressure,patchtst,node,12,True
-Random KV,0.25,Pressure,patchtst,node,122,True
-Random KV,0.25,Pressure,patchtst,node,1254,True
-Random KV,0.25,Pressure,patchtst,liquid,12,True
-Random KV,0.25,Pressure,patchtst,liquid,122,True
-Random KV,0.25,Pressure,patchtst,liquid,1254,True
-Random KV,0.25,Pressure,informer,standard,12,True
-Random KV,0.25,Pressure,informer,standard,122,True
-Random KV,0.25,Pressure,informer,standard,1254,True
-Random KV,0.25,Pressure,informer,koopman,12,True
-Random KV,0.25,Pressure,informer,koopman,122,True
-Random KV,0.25,Pressure,informer,koopman,1254,True
-Random KV,0.25,Pressure,informer,node,12,True
-Random KV,0.25,Pressure,informer,node,122,True
-Random KV,0.25,Pressure,informer,node,1254,True
-Random KV,0.25,Pressure,informer,liquid,12,True
-Random KV,0.25,Pressure,informer,liquid,122,True
-Random KV,0.25,Pressure,informer,liquid,1254,True
-Random KV,0.25,Pressure,autoformer,standard,12,True
-Random KV,0.25,Pressure,autoformer,standard,122,True
-Random KV,0.25,Pressure,autoformer,standard,1254,True
-Random KV,0.25,Pressure,autoformer,koopman,12,True
-Random KV,0.25,Pressure,autoformer,koopman,122,True
-Random KV,0.25,Pressure,autoformer,koopman,1254,True
-Random KV,0.25,Pressure,autoformer,node,12,True
-Random KV,0.25,Pressure,autoformer,node,122,True
-Random KV,0.25,Pressure,autoformer,node,1254,True
-Random KV,0.25,Pressure,autoformer,liquid,12,True
-Random KV,0.25,Pressure,autoformer,liquid,122,True
-Random KV,0.25,Pressure,autoformer,liquid,1254,True
-Random KV,0.25,Pressure,itransformer,standard,12,True
-Random KV,0.25,Pressure,itransformer,standard,122,True
-Random KV,0.25,Pressure,itransformer,standard,1254,True
-Random KV,0.25,Pressure,itransformer,koopman,12,True
-Random KV,0.25,Pressure,itransformer,koopman,122,True
-Random KV,0.25,Pressure,itransformer,koopman,1254,True
-Random KV,0.25,Pressure,itransformer,node,12,True
-Random KV,0.25,Pressure,itransformer,node,122,True
-Random KV,0.25,Pressure,itransformer,node,1254,True
-Random KV,0.25,Pressure,itransformer,liquid,12,True
-Random KV,0.25,Pressure,itransformer,liquid,122,True
-Random KV,0.25,Pressure,itransformer,liquid,1254,True
-Random KV,0.25,Cryptocurrency,transformer,standard,12,True
-Random KV,0.25,Cryptocurrency,transformer,standard,122,True
-Random KV,0.25,Cryptocurrency,transformer,standard,1254,True
-Random KV,0.25,Cryptocurrency,transformer,koopman,12,True
-Random KV,0.25,Cryptocurrency,transformer,koopman,122,True
-Random KV,0.25,Cryptocurrency,transformer,koopman,1254,True
-Random KV,0.25,Cryptocurrency,transformer,node,12,True
-Random KV,0.25,Cryptocurrency,transformer,node,122,True
-Random KV,0.25,Cryptocurrency,transformer,node,1254,True
-Random KV,0.25,Cryptocurrency,transformer,liquid,12,True
-Random KV,0.25,Cryptocurrency,transformer,liquid,122,True
-Random KV,0.25,Cryptocurrency,transformer,liquid,1254,True
-Random KV,0.25,Cryptocurrency,patchtst,standard,12,True
-Random KV,0.25,Cryptocurrency,patchtst,standard,122,True
-Random KV,0.25,Cryptocurrency,patchtst,standard,1254,True
-Random KV,0.25,Cryptocurrency,patchtst,koopman,12,True
-Random KV,0.25,Cryptocurrency,patchtst,koopman,122,True
-Random KV,0.25,Cryptocurrency,patchtst,koopman,1254,True
-Random KV,0.25,Cryptocurrency,patchtst,node,12,True
-Random KV,0.25,Cryptocurrency,patchtst,node,122,True
-Random KV,0.25,Cryptocurrency,patchtst,node,1254,True
-Random KV,0.25,Cryptocurrency,patchtst,liquid,12,True
-Random KV,0.25,Cryptocurrency,patchtst,liquid,122,True
-Random KV,0.25,Cryptocurrency,patchtst,liquid,1254,True
-Random KV,0.25,Cryptocurrency,informer,standard,12,True
-Random KV,0.25,Cryptocurrency,informer,standard,122,True
-Random KV,0.25,Cryptocurrency,informer,standard,1254,True
-Random KV,0.25,Cryptocurrency,informer,koopman,12,True
-Random KV,0.25,Cryptocurrency,informer,koopman,122,True
-Random KV,0.25,Cryptocurrency,informer,koopman,1254,True
-Random KV,0.25,Cryptocurrency,informer,node,12,True
-Random KV,0.25,Cryptocurrency,informer,node,122,True
-Random KV,0.25,Cryptocurrency,informer,node,1254,True
-Random KV,0.25,Cryptocurrency,informer,liquid,12,True
-Random KV,0.25,Cryptocurrency,informer,liquid,122,True
-Random KV,0.25,Cryptocurrency,informer,liquid,1254,True
-Random KV,0.25,Cryptocurrency,autoformer,standard,12,True
-Random KV,0.25,Cryptocurrency,autoformer,standard,122,True
-Random KV,0.25,Cryptocurrency,autoformer,standard,1254,True
-Random KV,0.25,Cryptocurrency,autoformer,koopman,12,True
-Random KV,0.25,Cryptocurrency,autoformer,koopman,122,True
-Random KV,0.25,Cryptocurrency,autoformer,koopman,1254,True
-Random KV,0.25,Cryptocurrency,autoformer,node,12,True
-Random KV,0.25,Cryptocurrency,autoformer,node,122,True
-Random KV,0.25,Cryptocurrency,autoformer,node,1254,True
-Random KV,0.25,Cryptocurrency,autoformer,liquid,12,True
-Random KV,0.25,Cryptocurrency,autoformer,liquid,122,True
-Random KV,0.25,Cryptocurrency,autoformer,liquid,1254,True
-Random KV,0.25,Cryptocurrency,itransformer,standard,12,True
-Random KV,0.25,Cryptocurrency,itransformer,standard,122,True
-Random KV,0.25,Cryptocurrency,itransformer,standard,1254,True
-Random KV,0.25,Cryptocurrency,itransformer,koopman,12,True
-Random KV,0.25,Cryptocurrency,itransformer,koopman,122,True
-Random KV,0.25,Cryptocurrency,itransformer,koopman,1254,True
-Random KV,0.25,Cryptocurrency,itransformer,node,12,True
-Random KV,0.25,Cryptocurrency,itransformer,node,122,True
-Random KV,0.25,Cryptocurrency,itransformer,node,1254,True
-Random KV,0.25,Cryptocurrency,itransformer,liquid,12,True
-Random KV,0.25,Cryptocurrency,itransformer,liquid,122,True
-Random KV,0.25,Cryptocurrency,itransformer,liquid,1254,True
-Random KV,0.25,Temperature,transformer,standard,12,True
-Random KV,0.25,Temperature,transformer,standard,122,True
-Random KV,0.25,Temperature,transformer,standard,1254,True
-Random KV,0.25,Temperature,transformer,koopman,12,True
-Random KV,0.25,Temperature,transformer,koopman,122,True
-Random KV,0.25,Temperature,transformer,koopman,1254,True
-Random KV,0.25,Temperature,transformer,node,12,True
-Random KV,0.25,Temperature,transformer,node,122,True
-Random KV,0.25,Temperature,transformer,node,1254,True
-Random KV,0.25,Temperature,transformer,liquid,12,True
-Random KV,0.25,Temperature,transformer,liquid,122,True
-Random KV,0.25,Temperature,transformer,liquid,1254,True
-Random KV,0.25,Temperature,patchtst,standard,12,True
-Random KV,0.25,Temperature,patchtst,standard,122,True
-Random KV,0.25,Temperature,patchtst,standard,1254,True
-Random KV,0.25,Temperature,patchtst,koopman,12,True
-Random KV,0.25,Temperature,patchtst,koopman,122,True
-Random KV,0.25,Temperature,patchtst,koopman,1254,True
-Random KV,0.25,Temperature,patchtst,node,12,True
-Random KV,0.25,Temperature,patchtst,node,122,True
-Random KV,0.25,Temperature,patchtst,node,1254,True
-Random KV,0.25,Temperature,patchtst,liquid,12,True
-Random KV,0.25,Temperature,patchtst,liquid,122,True
-Random KV,0.25,Temperature,patchtst,liquid,1254,True
-Random KV,0.25,Temperature,informer,standard,12,True
-Random KV,0.25,Temperature,informer,standard,122,True
-Random KV,0.25,Temperature,informer,standard,1254,True
-Random KV,0.25,Temperature,informer,koopman,12,True
-Random KV,0.25,Temperature,informer,koopman,122,True
-Random KV,0.25,Temperature,informer,koopman,1254,True
-Random KV,0.25,Temperature,informer,node,12,True
-Random KV,0.25,Temperature,informer,node,122,True
-Random KV,0.25,Temperature,informer,node,1254,True
-Random KV,0.25,Temperature,informer,liquid,12,True
-Random KV,0.25,Temperature,informer,liquid,122,True
-Random KV,0.25,Temperature,informer,liquid,1254,True
-Random KV,0.25,Temperature,autoformer,standard,12,True
-Random KV,0.25,Temperature,autoformer,standard,122,True
-Random KV,0.25,Temperature,autoformer,standard,1254,True
-Random KV,0.25,Temperature,autoformer,koopman,12,True
-Random KV,0.25,Temperature,autoformer,koopman,122,True
-Random KV,0.25,Temperature,autoformer,koopman,1254,True
-Random KV,0.25,Temperature,autoformer,node,12,True
-Random KV,0.25,Temperature,autoformer,node,122,True
-Random KV,0.25,Temperature,autoformer,node,1254,True
-Random KV,0.25,Temperature,autoformer,liquid,12,True
-Random KV,0.25,Temperature,autoformer,liquid,122,True
-Random KV,0.25,Temperature,autoformer,liquid,1254,True
-Random KV,0.25,Temperature,itransformer,standard,12,True
-Random KV,0.25,Temperature,itransformer,standard,122,True
-Random KV,0.25,Temperature,itransformer,standard,1254,True
-Random KV,0.25,Temperature,itransformer,koopman,12,True
-Random KV,0.25,Temperature,itransformer,koopman,122,True
-Random KV,0.25,Temperature,itransformer,koopman,1254,True
-Random KV,0.25,Temperature,itransformer,node,12,True
-Random KV,0.25,Temperature,itransformer,node,122,True
-Random KV,0.25,Temperature,itransformer,node,1254,True
-Random KV,0.25,Temperature,itransformer,liquid,12,True
-Random KV,0.25,Temperature,itransformer,liquid,122,True
-Random KV,0.25,Temperature,itransformer,liquid,1254,True
-Random KV,0.25,Wind Speed,transformer,standard,12,True
-Random KV,0.25,Wind Speed,transformer,standard,122,True
-Random KV,0.25,Wind Speed,transformer,standard,1254,True
-Random KV,0.25,Wind Speed,transformer,koopman,12,True
-Random KV,0.25,Wind Speed,transformer,koopman,122,True
-Random KV,0.25,Wind Speed,transformer,koopman,1254,True
-Random KV,0.25,Wind Speed,transformer,node,12,True
-Random KV,0.25,Wind Speed,transformer,node,122,True
-Random KV,0.25,Wind Speed,transformer,node,1254,True
-Random KV,0.25,Wind Speed,transformer,liquid,12,True
-Random KV,0.25,Wind Speed,transformer,liquid,122,True
-Random KV,0.25,Wind Speed,transformer,liquid,1254,True
-Random KV,0.25,Wind Speed,patchtst,standard,12,True
-Random KV,0.25,Wind Speed,patchtst,standard,122,True
-Random KV,0.25,Wind Speed,patchtst,standard,1254,True
-Random KV,0.25,Wind Speed,patchtst,koopman,12,True
-Random KV,0.25,Wind Speed,patchtst,koopman,122,True
-Random KV,0.25,Wind Speed,patchtst,koopman,1254,True
-Random KV,0.25,Wind Speed,patchtst,node,12,True
-Random KV,0.25,Wind Speed,patchtst,node,122,True
-Random KV,0.25,Wind Speed,patchtst,node,1254,True
-Random KV,0.25,Wind Speed,patchtst,liquid,12,True
-Random KV,0.25,Wind Speed,patchtst,liquid,122,True
-Random KV,0.25,Wind Speed,patchtst,liquid,1254,True
-Random KV,0.25,Wind Speed,informer,standard,12,True
-Random KV,0.25,Wind Speed,informer,standard,122,True
-Random KV,0.25,Wind Speed,informer,standard,1254,True
-Random KV,0.25,Wind Speed,informer,koopman,12,True
-Random KV,0.25,Wind Speed,informer,koopman,122,True
-Random KV,0.25,Wind Speed,informer,koopman,1254,True
-Random KV,0.25,Wind Speed,informer,node,12,True
-Random KV,0.25,Wind Speed,informer,node,122,True
-Random KV,0.25,Wind Speed,informer,node,1254,True
-Random KV,0.25,Wind Speed,informer,liquid,12,True
-Random KV,0.25,Wind Speed,informer,liquid,122,True
-Random KV,0.25,Wind Speed,informer,liquid,1254,True
-Random KV,0.25,Wind Speed,autoformer,standard,12,True
-Random KV,0.25,Wind Speed,autoformer,standard,122,True
-Random KV,0.25,Wind Speed,autoformer,standard,1254,True
-Random KV,0.25,Wind Speed,autoformer,koopman,12,True
-Random KV,0.25,Wind Speed,autoformer,koopman,122,True
-Random KV,0.25,Wind Speed,autoformer,koopman,1254,True
-Random KV,0.25,Wind Speed,autoformer,node,12,True
-Random KV,0.25,Wind Speed,autoformer,node,122,True
-Random KV,0.25,Wind Speed,autoformer,node,1254,True
-Random KV,0.25,Wind Speed,autoformer,liquid,12,True
-Random KV,0.25,Wind Speed,autoformer,liquid,122,True
-Random KV,0.25,Wind Speed,autoformer,liquid,1254,True
-Random KV,0.25,Wind Speed,itransformer,standard,12,True
-Random KV,0.25,Wind Speed,itransformer,standard,122,True
-Random KV,0.25,Wind Speed,itransformer,standard,1254,True
-Random KV,0.25,Wind Speed,itransformer,koopman,12,True
-Random KV,0.25,Wind Speed,itransformer,koopman,122,True
-Random KV,0.25,Wind Speed,itransformer,koopman,1254,True
-Random KV,0.25,Wind Speed,itransformer,node,12,True
-Random KV,0.25,Wind Speed,itransformer,node,122,True
-Random KV,0.25,Wind Speed,itransformer,node,1254,True
-Random KV,0.25,Wind Speed,itransformer,liquid,12,True
-Random KV,0.25,Wind Speed,itransformer,liquid,122,True
-Random KV,0.25,Wind Speed,itransformer,liquid,1254,True
-Random KV,0.25,Energy,transformer,standard,12,True
-Random KV,0.25,Energy,transformer,standard,122,True
-Random KV,0.25,Energy,transformer,standard,1254,True
-Random KV,0.25,Energy,transformer,koopman,12,True
-Random KV,0.25,Energy,transformer,koopman,122,True
-Random KV,0.25,Energy,transformer,koopman,1254,True
-Random KV,0.25,Energy,transformer,node,12,True
-Random KV,0.25,Energy,transformer,node,122,True
-Random KV,0.25,Energy,transformer,node,1254,True
-Random KV,0.25,Energy,transformer,liquid,12,True
-Random KV,0.25,Energy,transformer,liquid,122,True
-Random KV,0.25,Energy,transformer,liquid,1254,True
-Random KV,0.25,Energy,patchtst,standard,12,True
-Random KV,0.25,Energy,patchtst,standard,122,True
-Random KV,0.25,Energy,patchtst,standard,1254,True
-Random KV,0.25,Energy,patchtst,koopman,12,True
-Random KV,0.25,Energy,patchtst,koopman,122,True
-Random KV,0.25,Energy,patchtst,koopman,1254,True
-Random KV,0.25,Energy,patchtst,node,12,True
-Random KV,0.25,Energy,patchtst,node,122,True
-Random KV,0.25,Energy,patchtst,node,1254,True
-Random KV,0.25,Energy,patchtst,liquid,12,True
-Random KV,0.25,Energy,patchtst,liquid,122,True
-Random KV,0.25,Energy,patchtst,liquid,1254,True
-Random KV,0.25,Energy,informer,standard,12,True
-Random KV,0.25,Energy,informer,standard,122,True
-Random KV,0.25,Energy,informer,standard,1254,True
-Random KV,0.25,Energy,informer,koopman,12,True
-Random KV,0.25,Energy,informer,koopman,122,True
-Random KV,0.25,Energy,informer,koopman,1254,True
-Random KV,0.25,Energy,informer,node,12,True
-Random KV,0.25,Energy,informer,node,122,True
-Random KV,0.25,Energy,informer,node,1254,True
-Random KV,0.25,Energy,informer,liquid,12,True
-Random KV,0.25,Energy,informer,liquid,122,True
-Random KV,0.25,Energy,informer,liquid,1254,True
-Random KV,0.25,Energy,autoformer,standard,12,True
-Random KV,0.25,Energy,autoformer,standard,122,True
-Random KV,0.25,Energy,autoformer,standard,1254,True
-Random KV,0.25,Energy,autoformer,koopman,12,True
-Random KV,0.25,Energy,autoformer,koopman,122,True
-Random KV,0.25,Energy,autoformer,koopman,1254,True
-Random KV,0.25,Energy,autoformer,node,12,True
-Random KV,0.25,Energy,autoformer,node,122,True
-Random KV,0.25,Energy,autoformer,node,1254,True
-Random KV,0.25,Energy,autoformer,liquid,12,True
-Random KV,0.25,Energy,autoformer,liquid,122,True
-Random KV,0.25,Energy,autoformer,liquid,1254,True
-Random KV,0.25,Energy,itransformer,standard,12,True
-Random KV,0.25,Energy,itransformer,standard,122,True
-Random KV,0.25,Energy,itransformer,standard,1254,True
-Random KV,0.25,Energy,itransformer,koopman,12,True
-Random KV,0.25,Energy,itransformer,koopman,122,True
-Random KV,0.25,Energy,itransformer,koopman,1254,True
-Random KV,0.25,Energy,itransformer,node,12,True
-Random KV,0.25,Energy,itransformer,node,122,True
-Random KV,0.25,Energy,itransformer,node,1254,True
-Random KV,0.25,Energy,itransformer,liquid,12,True
-Random KV,0.25,Energy,itransformer,liquid,122,True
-Random KV,0.25,Energy,itransformer,liquid,1254,True
+Random-KV,0.25,Pressure,transformer,standard,12,True
+Random-KV,0.25,Pressure,transformer,standard,122,True
+Random-KV,0.25,Pressure,transformer,standard,1254,True
+Random-KV,0.25,Pressure,transformer,koopman,12,True
+Random-KV,0.25,Pressure,transformer,koopman,122,True
+Random-KV,0.25,Pressure,transformer,koopman,1254,True
+Random-KV,0.25,Pressure,transformer,node,12,True
+Random-KV,0.25,Pressure,transformer,node,122,True
+Random-KV,0.25,Pressure,transformer,node,1254,True
+Random-KV,0.25,Pressure,transformer,liquid,12,True
+Random-KV,0.25,Pressure,transformer,liquid,122,True
+Random-KV,0.25,Pressure,transformer,liquid,1254,True
+Random-KV,0.25,Pressure,patchtst,standard,12,True
+Random-KV,0.25,Pressure,patchtst,standard,122,True
+Random-KV,0.25,Pressure,patchtst,standard,1254,True
+Random-KV,0.25,Pressure,patchtst,koopman,12,True
+Random-KV,0.25,Pressure,patchtst,koopman,122,True
+Random-KV,0.25,Pressure,patchtst,koopman,1254,True
+Random-KV,0.25,Pressure,patchtst,node,12,True
+Random-KV,0.25,Pressure,patchtst,node,122,True
+Random-KV,0.25,Pressure,patchtst,node,1254,True
+Random-KV,0.25,Pressure,patchtst,liquid,12,True
+Random-KV,0.25,Pressure,patchtst,liquid,122,True
+Random-KV,0.25,Pressure,patchtst,liquid,1254,True
+Random-KV,0.25,Pressure,informer,standard,12,True
+Random-KV,0.25,Pressure,informer,standard,122,True
+Random-KV,0.25,Pressure,informer,standard,1254,True
+Random-KV,0.25,Pressure,informer,koopman,12,True
+Random-KV,0.25,Pressure,informer,koopman,122,True
+Random-KV,0.25,Pressure,informer,koopman,1254,True
+Random-KV,0.25,Pressure,informer,node,12,True
+Random-KV,0.25,Pressure,informer,node,122,True
+Random-KV,0.25,Pressure,informer,node,1254,True
+Random-KV,0.25,Pressure,informer,liquid,12,True
+Random-KV,0.25,Pressure,informer,liquid,122,True
+Random-KV,0.25,Pressure,informer,liquid,1254,True
+Random-KV,0.25,Pressure,autoformer,standard,12,True
+Random-KV,0.25,Pressure,autoformer,standard,122,True
+Random-KV,0.25,Pressure,autoformer,standard,1254,True
+Random-KV,0.25,Pressure,autoformer,koopman,12,True
+Random-KV,0.25,Pressure,autoformer,koopman,122,True
+Random-KV,0.25,Pressure,autoformer,koopman,1254,True
+Random-KV,0.25,Pressure,autoformer,node,12,True
+Random-KV,0.25,Pressure,autoformer,node,122,True
+Random-KV,0.25,Pressure,autoformer,node,1254,True
+Random-KV,0.25,Pressure,autoformer,liquid,12,True
+Random-KV,0.25,Pressure,autoformer,liquid,122,True
+Random-KV,0.25,Pressure,autoformer,liquid,1254,True
+Random-KV,0.25,Pressure,itransformer,standard,12,True
+Random-KV,0.25,Pressure,itransformer,standard,122,True
+Random-KV,0.25,Pressure,itransformer,standard,1254,True
+Random-KV,0.25,Pressure,itransformer,koopman,12,True
+Random-KV,0.25,Pressure,itransformer,koopman,122,True
+Random-KV,0.25,Pressure,itransformer,koopman,1254,True
+Random-KV,0.25,Pressure,itransformer,node,12,True
+Random-KV,0.25,Pressure,itransformer,node,122,True
+Random-KV,0.25,Pressure,itransformer,node,1254,True
+Random-KV,0.25,Pressure,itransformer,liquid,12,True
+Random-KV,0.25,Pressure,itransformer,liquid,122,True
+Random-KV,0.25,Pressure,itransformer,liquid,1254,True
+Random-KV,0.25,Cryptocurrency,transformer,standard,12,True
+Random-KV,0.25,Cryptocurrency,transformer,standard,122,True
+Random-KV,0.25,Cryptocurrency,transformer,standard,1254,True
+Random-KV,0.25,Cryptocurrency,transformer,koopman,12,True
+Random-KV,0.25,Cryptocurrency,transformer,koopman,122,True
+Random-KV,0.25,Cryptocurrency,transformer,koopman,1254,True
+Random-KV,0.25,Cryptocurrency,transformer,node,12,True
+Random-KV,0.25,Cryptocurrency,transformer,node,122,True
+Random-KV,0.25,Cryptocurrency,transformer,node,1254,True
+Random-KV,0.25,Cryptocurrency,transformer,liquid,12,True
+Random-KV,0.25,Cryptocurrency,transformer,liquid,122,True
+Random-KV,0.25,Cryptocurrency,transformer,liquid,1254,True
+Random-KV,0.25,Cryptocurrency,patchtst,standard,12,True
+Random-KV,0.25,Cryptocurrency,patchtst,standard,122,True
+Random-KV,0.25,Cryptocurrency,patchtst,standard,1254,True
+Random-KV,0.25,Cryptocurrency,patchtst,koopman,12,True
+Random-KV,0.25,Cryptocurrency,patchtst,koopman,122,True
+Random-KV,0.25,Cryptocurrency,patchtst,koopman,1254,True
+Random-KV,0.25,Cryptocurrency,patchtst,node,12,True
+Random-KV,0.25,Cryptocurrency,patchtst,node,122,True
+Random-KV,0.25,Cryptocurrency,patchtst,node,1254,True
+Random-KV,0.25,Cryptocurrency,patchtst,liquid,12,True
+Random-KV,0.25,Cryptocurrency,patchtst,liquid,122,True
+Random-KV,0.25,Cryptocurrency,patchtst,liquid,1254,True
+Random-KV,0.25,Cryptocurrency,informer,standard,12,True
+Random-KV,0.25,Cryptocurrency,informer,standard,122,True
+Random-KV,0.25,Cryptocurrency,informer,standard,1254,True
+Random-KV,0.25,Cryptocurrency,informer,koopman,12,True
+Random-KV,0.25,Cryptocurrency,informer,koopman,122,True
+Random-KV,0.25,Cryptocurrency,informer,koopman,1254,True
+Random-KV,0.25,Cryptocurrency,informer,node,12,True
+Random-KV,0.25,Cryptocurrency,informer,node,122,True
+Random-KV,0.25,Cryptocurrency,informer,node,1254,True
+Random-KV,0.25,Cryptocurrency,informer,liquid,12,True
+Random-KV,0.25,Cryptocurrency,informer,liquid,122,True
+Random-KV,0.25,Cryptocurrency,informer,liquid,1254,True
+Random-KV,0.25,Cryptocurrency,autoformer,standard,12,True
+Random-KV,0.25,Cryptocurrency,autoformer,standard,122,True
+Random-KV,0.25,Cryptocurrency,autoformer,standard,1254,True
+Random-KV,0.25,Cryptocurrency,autoformer,koopman,12,True
+Random-KV,0.25,Cryptocurrency,autoformer,koopman,122,True
+Random-KV,0.25,Cryptocurrency,autoformer,koopman,1254,True
+Random-KV,0.25,Cryptocurrency,autoformer,node,12,True
+Random-KV,0.25,Cryptocurrency,autoformer,node,122,True
+Random-KV,0.25,Cryptocurrency,autoformer,node,1254,True
+Random-KV,0.25,Cryptocurrency,autoformer,liquid,12,True
+Random-KV,0.25,Cryptocurrency,autoformer,liquid,122,True
+Random-KV,0.25,Cryptocurrency,autoformer,liquid,1254,True
+Random-KV,0.25,Cryptocurrency,itransformer,standard,12,True
+Random-KV,0.25,Cryptocurrency,itransformer,standard,122,True
+Random-KV,0.25,Cryptocurrency,itransformer,standard,1254,True
+Random-KV,0.25,Cryptocurrency,itransformer,koopman,12,True
+Random-KV,0.25,Cryptocurrency,itransformer,koopman,122,True
+Random-KV,0.25,Cryptocurrency,itransformer,koopman,1254,True
+Random-KV,0.25,Cryptocurrency,itransformer,node,12,True
+Random-KV,0.25,Cryptocurrency,itransformer,node,122,True
+Random-KV,0.25,Cryptocurrency,itransformer,node,1254,True
+Random-KV,0.25,Cryptocurrency,itransformer,liquid,12,True
+Random-KV,0.25,Cryptocurrency,itransformer,liquid,122,True
+Random-KV,0.25,Cryptocurrency,itransformer,liquid,1254,True
+Random-KV,0.25,Temperature,transformer,standard,12,True
+Random-KV,0.25,Temperature,transformer,standard,122,True
+Random-KV,0.25,Temperature,transformer,standard,1254,True
+Random-KV,0.25,Temperature,transformer,koopman,12,True
+Random-KV,0.25,Temperature,transformer,koopman,122,True
+Random-KV,0.25,Temperature,transformer,koopman,1254,True
+Random-KV,0.25,Temperature,transformer,node,12,True
+Random-KV,0.25,Temperature,transformer,node,122,True
+Random-KV,0.25,Temperature,transformer,node,1254,True
+Random-KV,0.25,Temperature,transformer,liquid,12,True
+Random-KV,0.25,Temperature,transformer,liquid,122,True
+Random-KV,0.25,Temperature,transformer,liquid,1254,True
+Random-KV,0.25,Temperature,patchtst,standard,12,True
+Random-KV,0.25,Temperature,patchtst,standard,122,True
+Random-KV,0.25,Temperature,patchtst,standard,1254,True
+Random-KV,0.25,Temperature,patchtst,koopman,12,True
+Random-KV,0.25,Temperature,patchtst,koopman,122,True
+Random-KV,0.25,Temperature,patchtst,koopman,1254,True
+Random-KV,0.25,Temperature,patchtst,node,12,True
+Random-KV,0.25,Temperature,patchtst,node,122,True
+Random-KV,0.25,Temperature,patchtst,node,1254,True
+Random-KV,0.25,Temperature,patchtst,liquid,12,True
+Random-KV,0.25,Temperature,patchtst,liquid,122,True
+Random-KV,0.25,Temperature,patchtst,liquid,1254,True
+Random-KV,0.25,Temperature,informer,standard,12,True
+Random-KV,0.25,Temperature,informer,standard,122,True
+Random-KV,0.25,Temperature,informer,standard,1254,True
+Random-KV,0.25,Temperature,informer,koopman,12,True
+Random-KV,0.25,Temperature,informer,koopman,122,True
+Random-KV,0.25,Temperature,informer,koopman,1254,True
+Random-KV,0.25,Temperature,informer,node,12,True
+Random-KV,0.25,Temperature,informer,node,122,True
+Random-KV,0.25,Temperature,informer,node,1254,True
+Random-KV,0.25,Temperature,informer,liquid,12,True
+Random-KV,0.25,Temperature,informer,liquid,122,True
+Random-KV,0.25,Temperature,informer,liquid,1254,True
+Random-KV,0.25,Temperature,autoformer,standard,12,True
+Random-KV,0.25,Temperature,autoformer,standard,122,True
+Random-KV,0.25,Temperature,autoformer,standard,1254,True
+Random-KV,0.25,Temperature,autoformer,koopman,12,True
+Random-KV,0.25,Temperature,autoformer,koopman,122,True
+Random-KV,0.25,Temperature,autoformer,koopman,1254,True
+Random-KV,0.25,Temperature,autoformer,node,12,True
+Random-KV,0.25,Temperature,autoformer,node,122,True
+Random-KV,0.25,Temperature,autoformer,node,1254,True
+Random-KV,0.25,Temperature,autoformer,liquid,12,True
+Random-KV,0.25,Temperature,autoformer,liquid,122,True
+Random-KV,0.25,Temperature,autoformer,liquid,1254,True
+Random-KV,0.25,Temperature,itransformer,standard,12,True
+Random-KV,0.25,Temperature,itransformer,standard,122,True
+Random-KV,0.25,Temperature,itransformer,standard,1254,True
+Random-KV,0.25,Temperature,itransformer,koopman,12,True
+Random-KV,0.25,Temperature,itransformer,koopman,122,True
+Random-KV,0.25,Temperature,itransformer,koopman,1254,True
+Random-KV,0.25,Temperature,itransformer,node,12,True
+Random-KV,0.25,Temperature,itransformer,node,122,True
+Random-KV,0.25,Temperature,itransformer,node,1254,True
+Random-KV,0.25,Temperature,itransformer,liquid,12,True
+Random-KV,0.25,Temperature,itransformer,liquid,122,True
+Random-KV,0.25,Temperature,itransformer,liquid,1254,True
+Random-KV,0.25,Wind Speed,transformer,standard,12,True
+Random-KV,0.25,Wind Speed,transformer,standard,122,True
+Random-KV,0.25,Wind Speed,transformer,standard,1254,True
+Random-KV,0.25,Wind Speed,transformer,koopman,12,True
+Random-KV,0.25,Wind Speed,transformer,koopman,122,True
+Random-KV,0.25,Wind Speed,transformer,koopman,1254,True
+Random-KV,0.25,Wind Speed,transformer,node,12,True
+Random-KV,0.25,Wind Speed,transformer,node,122,True
+Random-KV,0.25,Wind Speed,transformer,node,1254,True
+Random-KV,0.25,Wind Speed,transformer,liquid,12,True
+Random-KV,0.25,Wind Speed,transformer,liquid,122,True
+Random-KV,0.25,Wind Speed,transformer,liquid,1254,True
+Random-KV,0.25,Wind Speed,patchtst,standard,12,True
+Random-KV,0.25,Wind Speed,patchtst,standard,122,True
+Random-KV,0.25,Wind Speed,patchtst,standard,1254,True
+Random-KV,0.25,Wind Speed,patchtst,koopman,12,True
+Random-KV,0.25,Wind Speed,patchtst,koopman,122,True
+Random-KV,0.25,Wind Speed,patchtst,koopman,1254,True
+Random-KV,0.25,Wind Speed,patchtst,node,12,True
+Random-KV,0.25,Wind Speed,patchtst,node,122,True
+Random-KV,0.25,Wind Speed,patchtst,node,1254,True
+Random-KV,0.25,Wind Speed,patchtst,liquid,12,True
+Random-KV,0.25,Wind Speed,patchtst,liquid,122,True
+Random-KV,0.25,Wind Speed,patchtst,liquid,1254,True
+Random-KV,0.25,Wind Speed,informer,standard,12,True
+Random-KV,0.25,Wind Speed,informer,standard,122,True
+Random-KV,0.25,Wind Speed,informer,standard,1254,True
+Random-KV,0.25,Wind Speed,informer,koopman,12,True
+Random-KV,0.25,Wind Speed,informer,koopman,122,True
+Random-KV,0.25,Wind Speed,informer,koopman,1254,True
+Random-KV,0.25,Wind Speed,informer,node,12,True
+Random-KV,0.25,Wind Speed,informer,node,122,True
+Random-KV,0.25,Wind Speed,informer,node,1254,True
+Random-KV,0.25,Wind Speed,informer,liquid,12,True
+Random-KV,0.25,Wind Speed,informer,liquid,122,True
+Random-KV,0.25,Wind Speed,informer,liquid,1254,True
+Random-KV,0.25,Wind Speed,autoformer,standard,12,True
+Random-KV,0.25,Wind Speed,autoformer,standard,122,True
+Random-KV,0.25,Wind Speed,autoformer,standard,1254,True
+Random-KV,0.25,Wind Speed,autoformer,koopman,12,True
+Random-KV,0.25,Wind Speed,autoformer,koopman,122,True
+Random-KV,0.25,Wind Speed,autoformer,koopman,1254,True
+Random-KV,0.25,Wind Speed,autoformer,node,12,True
+Random-KV,0.25,Wind Speed,autoformer,node,122,True
+Random-KV,0.25,Wind Speed,autoformer,node,1254,True
+Random-KV,0.25,Wind Speed,autoformer,liquid,12,True
+Random-KV,0.25,Wind Speed,autoformer,liquid,122,True
+Random-KV,0.25,Wind Speed,autoformer,liquid,1254,True
+Random-KV,0.25,Wind Speed,itransformer,standard,12,True
+Random-KV,0.25,Wind Speed,itransformer,standard,122,True
+Random-KV,0.25,Wind Speed,itransformer,standard,1254,True
+Random-KV,0.25,Wind Speed,itransformer,koopman,12,True
+Random-KV,0.25,Wind Speed,itransformer,koopman,122,True
+Random-KV,0.25,Wind Speed,itransformer,koopman,1254,True
+Random-KV,0.25,Wind Speed,itransformer,node,12,True
+Random-KV,0.25,Wind Speed,itransformer,node,122,True
+Random-KV,0.25,Wind Speed,itransformer,node,1254,True
+Random-KV,0.25,Wind Speed,itransformer,liquid,12,True
+Random-KV,0.25,Wind Speed,itransformer,liquid,122,True
+Random-KV,0.25,Wind Speed,itransformer,liquid,1254,True
+Random-KV,0.25,Energy,transformer,standard,12,True
+Random-KV,0.25,Energy,transformer,standard,122,True
+Random-KV,0.25,Energy,transformer,standard,1254,True
+Random-KV,0.25,Energy,transformer,koopman,12,True
+Random-KV,0.25,Energy,transformer,koopman,122,True
+Random-KV,0.25,Energy,transformer,koopman,1254,True
+Random-KV,0.25,Energy,transformer,node,12,True
+Random-KV,0.25,Energy,transformer,node,122,True
+Random-KV,0.25,Energy,transformer,node,1254,True
+Random-KV,0.25,Energy,transformer,liquid,12,True
+Random-KV,0.25,Energy,transformer,liquid,122,True
+Random-KV,0.25,Energy,transformer,liquid,1254,True
+Random-KV,0.25,Energy,patchtst,standard,12,True
+Random-KV,0.25,Energy,patchtst,standard,122,True
+Random-KV,0.25,Energy,patchtst,standard,1254,True
+Random-KV,0.25,Energy,patchtst,koopman,12,True
+Random-KV,0.25,Energy,patchtst,koopman,122,True
+Random-KV,0.25,Energy,patchtst,koopman,1254,True
+Random-KV,0.25,Energy,patchtst,node,12,True
+Random-KV,0.25,Energy,patchtst,node,122,True
+Random-KV,0.25,Energy,patchtst,node,1254,True
+Random-KV,0.25,Energy,patchtst,liquid,12,True
+Random-KV,0.25,Energy,patchtst,liquid,122,True
+Random-KV,0.25,Energy,patchtst,liquid,1254,True
+Random-KV,0.25,Energy,informer,standard,12,True
+Random-KV,0.25,Energy,informer,standard,122,True
+Random-KV,0.25,Energy,informer,standard,1254,True
+Random-KV,0.25,Energy,informer,koopman,12,True
+Random-KV,0.25,Energy,informer,koopman,122,True
+Random-KV,0.25,Energy,informer,koopman,1254,True
+Random-KV,0.25,Energy,informer,node,12,True
+Random-KV,0.25,Energy,informer,node,122,True
+Random-KV,0.25,Energy,informer,node,1254,True
+Random-KV,0.25,Energy,informer,liquid,12,True
+Random-KV,0.25,Energy,informer,liquid,122,True
+Random-KV,0.25,Energy,informer,liquid,1254,True
+Random-KV,0.25,Energy,autoformer,standard,12,True
+Random-KV,0.25,Energy,autoformer,standard,122,True
+Random-KV,0.25,Energy,autoformer,standard,1254,True
+Random-KV,0.25,Energy,autoformer,koopman,12,True
+Random-KV,0.25,Energy,autoformer,koopman,122,True
+Random-KV,0.25,Energy,autoformer,koopman,1254,True
+Random-KV,0.25,Energy,autoformer,node,12,True
+Random-KV,0.25,Energy,autoformer,node,122,True
+Random-KV,0.25,Energy,autoformer,node,1254,True
+Random-KV,0.25,Energy,autoformer,liquid,12,True
+Random-KV,0.25,Energy,autoformer,liquid,122,True
+Random-KV,0.25,Energy,autoformer,liquid,1254,True
+Random-KV,0.25,Energy,itransformer,standard,12,True
+Random-KV,0.25,Energy,itransformer,standard,122,True
+Random-KV,0.25,Energy,itransformer,standard,1254,True
+Random-KV,0.25,Energy,itransformer,koopman,12,True
+Random-KV,0.25,Energy,itransformer,koopman,122,True
+Random-KV,0.25,Energy,itransformer,koopman,1254,True
+Random-KV,0.25,Energy,itransformer,node,12,True
+Random-KV,0.25,Energy,itransformer,node,122,True
+Random-KV,0.25,Energy,itransformer,node,1254,True
+Random-KV,0.25,Energy,itransformer,liquid,12,True
+Random-KV,0.25,Energy,itransformer,liquid,122,True
+Random-KV,0.25,Energy,itransformer,liquid,1254,True
 Attention TopK,0.25,Pressure,transformer,standard,12,True
 Attention TopK,0.25,Pressure,transformer,standard,122,True
 Attention TopK,0.25,Pressure,transformer,standard,1254,True

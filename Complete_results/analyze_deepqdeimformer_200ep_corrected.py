@@ -38,11 +38,11 @@ METHODS = ["full", "aw_hqdeim", "random_kv", "attention_topk", "encoder_snapkv",
 METHOD_LABELS = {
     "full": "Full-KV",
     "aw_hqdeim": "AW-HQDEIM",
-    "random_kv": "Random KV",
+    "random_kv": "Random-KV",
     "attention_topk": "Attention TopK",
     "encoder_snapkv": "Encoder SnapKV",
     "encoder_h2o": r"Encoder H2O",
-    "qdeim": "QDEIM",
+    "qdeim": "Q-DEIM",
 }
 
 
